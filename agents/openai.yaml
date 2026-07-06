@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Governance Review"
+  short_description: "Review data governance architecture and map OSS tools"
+  default_prompt: "Use $data-governance-review to review my data governance design across quality, contracts, lineage, security, privacy, and audit."
